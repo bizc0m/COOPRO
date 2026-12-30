@@ -102,3 +102,11 @@ Après succès API, l’interface affiche exactement :
 > Demande de transmission confiée au prestataire e-mail.
 
 Le service ne garantit pas réception, lecture ou traitement du rapport.
+
+## Guide des interfaces
+
+Le panneau de connexion précède l’espace de saisie du rapport.
+
+![Accéder au rapport de terrain](docs/screenshots/accueil/acceder-au-rapport-de-terrain-1cd8b1.png)
+
+[Consulter le guide · 1 vue](docs/guide-interfaces.md)
